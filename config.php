@@ -3,10 +3,9 @@
 // UPDATE these with your DB credentials
 define('DB_HOST', '127.0.0.1');
 define('DB_PORT', '5432');
-define('DB_NAME', 'blogging');
-define('DB_USER', 'admin');
-define('DB_PASS', 'qwerty');
-
+define('DB_NAME', 'blog_app');     
+define('DB_USER', 'postgres');     
+define('DB_PASS', 'root');  
 
 function pdo()
 {
